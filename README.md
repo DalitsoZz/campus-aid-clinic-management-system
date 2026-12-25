@@ -1,5 +1,7 @@
 # Campus Aid Clinic Management System
 
+**Live application:** https://campus-aid-clinic-management-system.vercel.app
+
 A Vite and React web application for campus clinic workflows, including student, nurse, doctor, pharmacy, laboratory, receptionist, counselor, and administrator experiences.
 
 ## Requirements
@@ -20,6 +22,8 @@ A Vite and React web application for campus clinic workflows, including student,
 - `npm run lint` runs ESLint.
 
 ## Deployment
+
+Production: https://campus-aid-clinic-management-system.vercel.app
 
 The main web app is configured for Vercel in `vercel.json`. Configure production environment variables in the Vercel project settings; do not commit `.env` files, service-account JSON, API keys, or user exports. The AI proxy has its own configuration under `proxy-server/` and requires `NVIDIA_API_KEY` to be set in its deployment environment.
 
