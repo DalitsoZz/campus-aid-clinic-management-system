@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Campus Aid Clinic Management System: A modern, secure university clinic management system",
+  "homepage": "https://campus-aid-clinic-management-system.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/DalitsoZz/campus-aid-clinic-management-system.git"
