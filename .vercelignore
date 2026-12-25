@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+.cache/
+.temp/
+
+# Environment files
+.env
+.env.*
+!.env.example
+accountExport.json
+users.json
+scripts/service-account-key.json
+
+# Logs
+logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Test files
+test-*.js
+*.test.js
+*.spec.js
+
+# Scripts
+scripts/
+proxy-server/
+
+# Firebase files (if deploying to Vercel only)
+firebase.json
+.firebaserc
+firestore.indexes.json
+firestore.rules
+serviceAccountKey.json
+users.json
+
+# Documentation
+DEPLOYMENT_GUIDE.md
+IMPLEMENTATION_COMPLETE.md
+NURSE_DASHBOARD_README.md
+QUICK_START_NURSE.md
