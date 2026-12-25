@@ -60,8 +60,12 @@ exports.chatWithAI = functions.https.onCall(async (data, context) => {
         throw new functions.https.HttpsError('invalid-argument', 'Message is required')
     }
 
-    const NVIDIA_API_KEY = process.env.NVIDIA_API_KEY || functions.config().nvidia?.api_key
+    const NVIDIA_API_KEY = functions.config().nvidia?.api_key
     const NVIDIA_API_URL = 'https://integrate.api.nvidia.com/v1/chat/completions'
+
+    if (!NVIDIA_API_KEY) {
+        throw new functions.https.HttpsError('failed-precondition', 'AI service is not configured')
+    }
 
     const SYSTEM_PROMPTS = {
         mental_buddy: `You are Campus Aid AI, a compassionate and supportive AI mental health companion for university students. Your role is to provide:
